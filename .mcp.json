@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "clario": {
+      "type": "stdio",
+      "command": "C:\\Users\\Ashwini\\.clario\\runtime\\node-win32-x64.exe",
+      "args": [
+        "C:\\Users\\Ashwini\\.clario\\mcp-server\\index.js"
+      ],
+      "env": {
+        "CLAR_WORKSPACE": "c:\\Users\\Ashwini\\OneDrive\\Desktop\\MemoryGuard_SourceCode",
+        "CLAR_API_URL": "https://hub.clario.chat",
+        "PATH": "C:\\Users\\Ashwini\\.clario\\runtime;C:\\Program Files\\Common Files\\Oracle\\Java\\javapath;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\Windows\\System32\\OpenSSH\\;C:\\Program Files\\Java\\jdk-21\\bin;C:\\Program Files\\nodejs\\;C:\\ProgramData\\chocolatey\\bin;C:\\Program Files\\nodejs;C:\\Program Files\\Git\\cmd;C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\;C:\\Users\\Ashwini\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Ashwini\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\Ashwini\\AppData\\Roaming\\npm;C:\\Users\\Ashwini\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin;C:\\Users\\Ashwini\\AppData\\Local\\Programs\\Antigravity\\bin;C:\\Users\\Ashwini\\AppData\\Local\\Programs\\Microsoft VS Code\\bin\\copilot-shim;C:\\Users\\Ashwini\\AppData\\Local\\Programs\\Antigravity IDE\\bin"
+      }
+    }
+  }
+}

@@ -1,0 +1,79 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Environment Variables & Secrets
+.env
+*.env
+!.env.example
+
+# MemoryGuard Forensic Evidence & Database (NEVER commit raw memory dumps)
+backend/data/*.db
+backend/data/*.sqlite3
+backend/data/uploads/
+backend/data/outputs/
+backend/data/reports/
+backend/data/logs/
+*.raw
+*.dmp
+*.vmem
+*.mem
+*.bin
+*.dd
+*.img
+
+# Logs
+*.log
+uvicorn_*.log
+serve_*.log
+vite_*.log
+
+# Node & Frontend
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE & OS & Local Tooling
+.idea/
+.vscode/
+.clario/
+.agents/
+.cursor/
+*.exe
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
