@@ -115,8 +115,3 @@ python backend/test_day4_e2e.py
 
 ---
 
-## 🎓 Academic Defense & Viva Readiness
-See [`DEMO_GUIDE.md`](file:///c:/Users/DELL/Desktop/MemoryGuard/DEMO_GUIDE.md) for:
-- 5-Minute Live Demonstration Sequence
-- 10 Anticipated Examiner Viva Questions & Model Answers
-- Scientific defense of explainable heuristics vs. opaque AI black boxes
